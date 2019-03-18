@@ -42,6 +42,7 @@ Usage:
     ```
         Storage.setData('names', ['Nick', 'Joe', 'Kevin']);
         Storage.find('names', () => true); // ['Nick', 'Joe', 'Kevin']
+        Storage.find('names', () => false); // []
         Storage.find('names', name => name.toLowerCase().includes('n')); // ['Nick', 'Kevin']
         Storage.find('names', name => name.length === 3); // ['Joe']
     ```
