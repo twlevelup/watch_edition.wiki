@@ -36,3 +36,24 @@
 
     This will end up printing the following:
     ![](StorageHub.png)
+
+7. For arrays, there's a find functionality to retrieve all the objects in the list that return true from a callback function. 
+Usage:
+    ```
+        Storage.setData('names', ['Nick', 'Joe', 'Kevin']);
+        Storage.find('names', () => true); // ['Nick', 'Joe', 'Kevin']
+        Storage.find('names', name => name.toLowerCase().includes('n')); // ['Nick', 'Kevin']
+        Storage.find('names', name => name.length === 3); // ['Joe']
+
+
+        Storage.setData('names', [
+            {
+                'name': 'Natalia'
+            },
+            {
+            },
+            {
+            }
+        ]);
+
+    ```
