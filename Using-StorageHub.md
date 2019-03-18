@@ -44,16 +44,23 @@ Usage:
         Storage.find('names', () => true); // ['Nick', 'Joe', 'Kevin']
         Storage.find('names', name => name.toLowerCase().includes('n')); // ['Nick', 'Kevin']
         Storage.find('names', name => name.length === 3); // ['Joe']
+    ```
 
-
-        Storage.setData('names', [
+    ```
+        Storage.setData('contacts', [
             {
-                'name': 'Natalia'
+                'name': 'Allen'
             },
             {
+                'name': 'Belle',
+                'phone': 123123123
             },
             {
+                'phone': 234234234
             }
         ]);
+        Storage.find('contacts', contact => contact.hasOwnProperty("name") ); // [{'name': 'Allen'}, {'name': 'Belle', 'phone': 123123123}]
+        Storage.find('names', contact => contact.name && contact.name === 'Allen'); // [{'name': 'Allen'}]
+        Storage.find('names', name => !contact.name); // [{'phone': 234234234}]
 
     ```
