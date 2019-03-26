@@ -8,6 +8,7 @@ To embed one into your page, put this in your handlebars template:
 <my-map id="map"></my-map>
 ```
 
+
 **DON'T** forget to add ```id="map"```
 You can take a look at how the map element works at [framework/src/MyMap.js](https://github.com/twlevelup/watch_edition/blob/master/framework/src/MyMap.js).
 
