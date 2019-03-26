@@ -5,6 +5,6 @@ To embed one into your page, put this in your handlebars template:
 ```
 
 You can take a look at how the map element works
-framework/src/MyMap.js[here]\(https://github.com/twlevelup/watch_edition/blob/master/framework/src/MyMap.js).
+framework/src/MyMap.js[here](https://github.com/twlevelup/watch_edition/blob/master/framework/src/MyMap.js).
 
 
