@@ -1,5 +1,5 @@
 You may want to incorporate a map into your watch. 
-![](<img width="70" alt="watch map" src="https://user-images.githubusercontent.com/21189503/54979746-1556bb00-4ff8-11e9-8480-3779cbef7c47.png">)
+<img width="70" alt="watch map" src="https://user-images.githubusercontent.com/21189503/54979746-1556bb00-4ff8-11e9-8480-3779cbef7c47.png">
 
 To embed one into your page, put this in your handlebars template:
 ```html
