@@ -10,8 +10,8 @@ Here's how to get started:
 Once you've completed the above, have a read of the following:
 * [Styling your page](./Styling)
 * [Using buttons](./Using-Buttons)
-* [Using StorageHub](./Using-StorageHub)
-* [Using AudioHub](./Using-AudioHub)
+* [Using StorageHub](./Using-StorageHub) to learn how to store data in your watch app
+* [Using AudioHub](./Using-AudioHub) to learn how to use audio in your watch app
 * [View your code coverage](./Code-Coverage)
 
 ### General knowledge:
