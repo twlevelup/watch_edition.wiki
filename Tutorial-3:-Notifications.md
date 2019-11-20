@@ -8,12 +8,12 @@ The watch is capable of creating different types of notifications. For this exer
 
 Here are the principles again for your reference:
 ```
-●  Write a failing test
-●  Write just enough code to make the test pass
+1.  Write a failing test
+2.  Write just enough code to make the test pass
     ○ YAGNI - You Ain't Going To Need It
-●  Refactor
-●  Write the next failing test
-●  Rinse and repeat
+3.  Refactor
+4.  Write the next failing test
+5.  Rinse and repeat
 ```
 
 ### Write a failing test
