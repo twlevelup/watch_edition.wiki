@@ -1,6 +1,7 @@
 The Proto Watch is designed to be a simple low cost device.
 
-- **Audio**: speaker
+- **Audio**: Speaker, no mic
+- **Camera**: None
 - **Input**: 5 mechanical buttons
 - **Screen**: 240-by-240-pixel resolution. 1.54” (diagonal) colour TFT display
 - **Capacity**: 256MB Enough for a large amount of text, no video or images (beyond UI elements i.e. no photo, video or music library)
@@ -21,7 +22,7 @@ The watch is a low power device which should be able to run for several days wit
 
 # Sound
 
-The watch is capable of playing high fidelity audio using the AudioHub. Sound is not difficult to implement from a development perspective.
+The watch is capable of playing high fidelity audio using the [AudioHub](../Using-AudioHub). Sound is not difficult to implement from a development perspective.
 
 # Camera and microphone
 
@@ -37,7 +38,7 @@ When designing the product, teams can get carried away once they have access so 
 It is assumed that the watch can share and receive information from other watches or a central 
 server which the team have control over. Given the limited time in the course building developing server side software or actual integration across apps is strongly discouraged. There are some simple work arounds (remember they’re only building a prototype and only have about 24-48 hours during the course.
 
-You can simulate data coming from another system or watch using the notification form in the demo app, or by loading JSON files into the StorageHub when the app starts. You can simulate sending information to another device by triggering notifications from the watch.
+You can simulate data coming from another system or watch using the [notification](../Using-Notifications) form in the demo app, or by loading JSON files into the [StorageHub](../Using-StorageHub) when the app starts. You can simulate sending information to another device by triggering notifications from the watch.
 
 ## Helpful assumptions
 
@@ -63,14 +64,16 @@ Some teams have successfully integrated with FireBase, Google Maps and other sys
 
 As Google Maps is technically possible and it’s just a big time sink you can just use a screen shot for demo purposes. Having students mess around with the API for actual solution can be frustrating for everyone. But remember for students to learn we need to find the right balance between faking everything and writing everything by hand.
 
-See also [Notifications](#notifications)  and  [Storage](#storage) 
+See also [Notifications](#notifications) and [Storage](#storage) 
 
 # GPS
 
-Commonly comes into play with a lot of teams. There have been no problems using HTML5 Geolocation or just hard coding some co-ords for demo purposes.
+Commonly comes into play with a lot of teams. There have been no problems using HTML5 Geolocation or just hard coding some coordinates for demo purposes.
+
 # Notifications
 
 The watch can receive notifications. It is generally assumed that there is a central server the watches can communicate with and the teams have some control over e.g. a server in a school containing information about upcoming classes or test results. There is no need to build any server side functionality, it can be simulated using the notifications form in the demo app. Attempting to implement server side functionality is a rabbit hole you want to stay out of.
+
 # Storage
 
 StorageHub is a key value store and could be hacked to store files easily enough. If people are unsure about how to implement it, you can limit it to just JSON data.
