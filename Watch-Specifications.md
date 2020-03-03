@@ -14,7 +14,7 @@ The Proto Watch is designed to be a simple low cost device.
 
 # Telling the time
 
-This functionality is built in, whist it can be customised it does not need to be built.
+This functionality is built in, whist it can be customised it does not need to be built!
 
 # Power/Charging
 
